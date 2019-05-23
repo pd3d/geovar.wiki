@@ -15,13 +15,23 @@
       ```
 
 1. Get the **onshapepy** module,
-```
-python pip install onshapepy
-```
+   ```
+   python pip install onshapepy
+   ```
 
 2. Place the generated API keys in the user's home directory under **.onshapepy**
-```
-cd ~
-nano .onshapepy
-```
-Then copy the API keys using the same format as in the Windows section.
+   ```
+   cd ~
+   nano .onshapepy
+   ```
+   1. Use the layout specified by Onshape:
+      ```
+      creds:
+          access_key: *******YOUR API KEY*******
+          secret_key: *******YOUR API SECRET****
+      ```
+    2.  Replace the `*******YOUR API KEY*******` and `*******YOUR API SECRET****` sections with the keys retrieved from Onshape's developer portal
+    3.  Save file within the **user directory** `C:\Users\<USER_NAME>\`, using the **filename** `.onshapepy.`
+        >   **NOTE** Both **periods** on the `.onshapepy.` name are necessary!
+
+3. **ENJOY!**
