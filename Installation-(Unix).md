@@ -5,7 +5,7 @@
       apt upgrade
       ```
 
-   1. Install *pip*
+   1. Install **pip**
       > **NOTES:**
       > * Use **bootstrap** to properly install pip [1]
       > * Installation may require **sudo**
@@ -14,19 +14,12 @@
       python get-pip.py
       ```
 
-1. Install Python 3 by issuing the following commands in a terminal,
+1. Get the **onshapepy** module,
 ```
-sudo apt update
-sudo apt install python3 python3-pip
-```
-
-2. Get the _```onshapepy```_ module,
-```
-pip3 install --upgrade pip
-pip3 install onshapepy
+python pip install onshapepy
 ```
 
-3. Place the generated API keys in the user's home directory under _```.onshapepy```_
+2. Place the generated API keys in the user's home directory under **.onshapepy**
 ```
 cd ~
 nano .onshapepy
