@@ -24,13 +24,16 @@
    cd ~
    nano .onshapepy
    ```
+
    1. Use the layout specified by Onshape:
       ```
       creds:
           access_key: *******YOUR API KEY*******
           secret_key: *******YOUR API SECRET****
       ```
+
     2.  Replace the `*******YOUR API KEY*******` and `*******YOUR API SECRET****` sections with the keys retrieved from Onshape's developer portal
+
     3.  Save file within the **user directory** `C:\Users\<USER_NAME>\`, using the **filename** `.onshapepy.`
         >   **NOTE** Both **periods** on the `.onshapepy.` name are necessary!
 
