@@ -1,4 +1,10 @@
 0. Pre-requisites
+   1. Keep system up-to-date
+      ```
+      apt update
+      apt upgrade
+      ```
+
    1. Install *pip*
       > **NOTES:**
       > * Use **bootstrap** to properly install pip [1]
@@ -7,6 +13,7 @@
       curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
       python get-pip.py
       ```
+
 1. Install Python 3 by issuing the following commands in a terminal,
 ```
 sudo apt update
