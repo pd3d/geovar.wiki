@@ -14,7 +14,7 @@ The following steps will cover the installation of the _**geovar**_ program on a
 
 <img align="center" src="https://github.com/pd3d/geovar/blob/win3/media/fig_python_install.png"> 
 
-1. Using the Windows Command Prompt, install the following packages
+2. Using the Windows Command Prompt, install the following packages
    ```
    python -m pip install -U pip
    python -m pip install onshapepy
@@ -27,6 +27,6 @@ The following steps will cover the installation of the _**geovar**_ program on a
    >   **IF** Any additional **modules** are missing `ModuleNorFoundError: No module named '<module_name>'`, try installing said module in the command prompt `python -m pip install <module_name>`
    >   Missing modules `ModuleNorFoundError: No module named '<module_name>'` will be identified by IDLE
 
-1. Clone the _**geovar**_ GitHub [repo](https://github.com/pd3d/geovar)
+3. Clone the _**geovar**_ GitHub [repo](https://github.com/pd3d/geovar)
 
-1. Continue to [**Implementation**](https://github.com/pd3d/geovar/wiki/Implementation)
+4. Continue to [**Implementation**](https://github.com/pd3d/geovar/wiki/Implementation)
