@@ -7,4 +7,8 @@ Automatic generation of **all possible** _geometric variations_ from a _constrai
 
 > _**all possible** refers to the number of permutations dependent on the original object's number of constraints (Nvars) and the range of possible values for ech constraint (Nvals)_
 
+## Getting Started
+To start using _**geovar**_ follow, in order, the guides linked below;
+1. Installation (Windows)
+   1. Otherwise, Installation (Linux)
 
