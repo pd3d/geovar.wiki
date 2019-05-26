@@ -10,7 +10,7 @@ The following steps will cover the installation of the _**geovar**_ program on a
 
 1. Install the latest version of **Python 3.x**
    * Ensure to [download](https://www.python.org/downloads/release/python-373/) and install the **64-bit** version of **Python 3.x**
-   * ADD **Python 3.x** to your system's PATH variable
+   * Add **Python 3.x** to your system's **PATH** variable
 
 <img align="center" src="https://github.com/pd3d/geovar/blob/win3/media/fig_python_install.png"> 
 
@@ -23,34 +23,14 @@ The following steps will cover the installation of the _**geovar**_ program on a
    python -m pip install pexpect
    python -m pip install vtk
    ```
-
+   >   **NOTES:** 
+   >   **IF** Any additional **modules** are missing `ModuleNorFoundError: No module named '<module_name>'`, try installing said module in the command prompt `python -m pip install <module_name>`
+   >   Missing modules `ModuleNorFoundError: No module named '<module_name>'` will be identified by IDLE
 
 1. Clone the _**geovar**_ GitHub [repo](https://github.com/pd3d/geovar)
 
 
 
-1.  **Install the latest version of [Python 3](https://www.python.org/downloads/windows/)**
-    >   **NOTE** Make sure to add Python 3.x to the Windows **PATH** variable
-    
-    >   **RECOMMENDED** Check if Python 3.x was added to the **PATH** by executing `python` directly on the command prompt   
-
-
-
-2.  **Install the `onshapepy` module by typing the following in a command prompt**
-    >   **NOTE** Remember to always run the command prompt as **administrator**
-    ```
-    python -m pip install --upgrade pip
-    python -m pip install onshapepy
-    ```
-3.  **Install additional requirements using the command prompt**
-
-    The following required packages are usually missing on the baseline Python 3.x installation;
-    ```
-    python -m pip install pexpect
-    python -m pip install numpy
-    ```
-    >   **IF** Any additional **modules** are missing `ModuleNorFoundError: No module named '<module_name>'`, try installing said module in the command prompt `python -m pip install <module_name>`
-    >   **NOTE** Missing modules `ModuleNorFoundError: No module named '<module_name>'` will be identified by IDLE
     
 4.  **Create a file using a text editor like Notepad**
     1.  Within the file, type the following information;
