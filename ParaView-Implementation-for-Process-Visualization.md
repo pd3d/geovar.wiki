@@ -4,10 +4,12 @@ ParaView is an open-source, multi-platform data analysis and visualization appli
 
 ParaView Python modules allow for a seamless integration between any external Python script and the native ParaView visualization tools [2].
 
+Here we use ParaView to visualize every step of the **_geovar_** process or pipeline!
+
 
 
 ---
 
 # References
-[1] [ParaView - Welcome to Paraview](https://www.paraview.org/)
-[2] [ParaView Python](https://www.paraview.org/python/)
+1. [ParaView - Welcome to Paraview](https://www.paraview.org/)
+2. [ParaView Python](https://www.paraview.org/python/)
