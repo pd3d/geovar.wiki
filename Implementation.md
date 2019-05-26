@@ -1,13 +1,11 @@
 > **NOTE** The following steps apply to all operating systems and applications
 
 1. **Create a _constrained part_ using Onshape's configurations**
-   > **NOTE** Constraints can be imposed to an **Onshape** document through **variables** or **configurations**
-
-   > Here we recommend the use of **configurations** as these feature _default_, _minimum_, and _maximum_ value parameters
-
-   > To learn how to implement **configurations**, follow this Onshape [tutorial](https://www.onshape.com/videos/introducing-onshape-configurations)
-
-   > **permute** is the example Onshape part available to test the implementation of **GEOVAR**. Search for **permute** within Onshape's public domain and create a copy for testing and validation
+   > **NOTES:**
+   > * Constraints can be imposed to an **Onshape** document through **variables** or **configurations**
+   > * Here we recommend the use of **configurations** as these feature _default_, _minimum_, and _maximum_ value parameters
+   > * To learn how to implement **configurations**, follow this Onshape [tutorial](https://www.onshape.com/videos/introducing-onshape-configurations)
+   > * **permute** is the example Onshape part available to test the implementation of **GEOVAR**. Search for **permute** within Onshape's public domain and create a copy for testing and validation
 
 <br></br>
 <img align="center" src="https://github.com/pd3d/geovar/blob/win3/media/fig_onshape_permute.PNG">
