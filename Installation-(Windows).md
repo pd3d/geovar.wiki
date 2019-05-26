@@ -29,18 +29,4 @@ The following steps will cover the installation of the _**geovar**_ program on a
 
 1. Clone the _**geovar**_ GitHub [repo](https://github.com/pd3d/geovar)
 
-
-
-    
-4.  **Create a file using a text editor like Notepad**
-    1.  Within the file, type the following information;
-        ```
-        creds:
-            access_key: *******YOUR API KEY*******
-            secret_key: *******YOUR API SECRET****
-        ```
-    2.  Replace the `*******YOUR API KEY*******` and `*******YOUR API SECRET****` sections with the keys retrieved from Onshape's developer portal
-    3.  Save file within the **user directory** `C:\Users\<USER_NAME>\`, using the **filename** `.onshapepy.`
-        >   **NOTE** Both **periods** on the `.onshapepy.` name are necessary!
-
-5. **ENJOY!**
+1. Continue to [**Implementation**](https://github.com/pd3d/geovar/wiki/Implementation)
