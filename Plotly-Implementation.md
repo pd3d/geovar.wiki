@@ -23,8 +23,7 @@
 
 1. Download and install Node.js
    * [Node.js](https://nodejs.org/en/)
-   > **NOTE:**
-   > * Node.js will install the **npm** package, needed to install **orca** and **psutil**
+   > **NOTE:** Node.js will install the **npm** package, needed to install **orca** and **psutil**
 
 2. Install **orca**
    * Open Windows command prompt with administrator permissions
