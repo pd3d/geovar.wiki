@@ -4,8 +4,8 @@ Plotly, also known by its URL, Plot.ly,[1] is a technical computing company head
 
 Geometry visualization within **_geovar_** is handled by **Plotly**. Features of interest include:
 * Interactive, web-based plotting
-* Offline plotting (users do not need to register)[2](https://plot.ly/python/getting-started/#initialization-for-offline-plotting)
-* Static image export (support many formats, including: PNG and SVG)[3](https://plot.ly/python/static-image-export/#static-image-export)
+* Offline plotting (users do not need to register) [[2](https://plot.ly/python/getting-started/#initialization-for-offline-plotting)]
+* Static image export (support many formats, including: PNG and SVG) [[3](https://plot.ly/python/static-image-export/#static-image-export)]
 
 ---
 
@@ -50,3 +50,5 @@ Geometry visualization within **_geovar_** is handled by **Plotly**. Features of
 # References
 
 1. [Plotly](https://en.wikipedia.org/wiki/Plotly)
+2. [Plotly - Offline Plotting](https://plot.ly/python/getting-started/#initialization-for-offline-plotting)
+3. [Plotly - Static Image Export](https://plot.ly/python/static-image-export/#static-image-export)
