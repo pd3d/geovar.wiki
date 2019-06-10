@@ -8,8 +8,25 @@
 > * You must have Python 3.x installed
 > * The following instructions only apply to **Windows** systems... **_for now..._**
 
-0. Install Node.js (Windows)
-[Node.js](https://nodejs.org/en/)
+1. Install Node.js (Windows)
+   * [Node.js](https://nodejs.org/en/)
+
+> **NOTE:**
+> * Node.js will install the **npm** package, needed to install **orca** and **psutil**
+
+1. Install **orca**
+   * Open Windows command prompt with administrator permissions
+   * Enter the following command
+     ```
+     npm install -g electron@1.8.4 orca
+     ```
+1. Install **psutil**
+   * Open Windows command prompt with administrator permissions
+   * Move to the **Python 3.x** directory
+   * Enter the following command
+     ```
+     python -m pip install psutil
+     ```
 
 ## Required Python Packages (manual installation)
 
