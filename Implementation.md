@@ -2,7 +2,7 @@
 
 1. **Create a _constrained part_ using Onshape's configurations**
 > **NOTES:**
-> * _You may skip generating your own part and, instead, use [permute]_(https://cad.onshape.com/documents/46cf420076dee634faa36045/w/08ef97ea0438ee5398ad9d7f/e/1a7780ae5b5c17f0da8cff28)
+> * _You may skip generating your own part and, instead, use [permute](https://cad.onshape.com/documents/46cf420076dee634faa36045/w/08ef97ea0438ee5398ad9d7f/e/1a7780ae5b5c17f0da8cff28)_
 > * Constraints can be imposed to an **Onshape** document through **configuration variables**
 > * Here we recommend the use of **configurations** as these feature _default_, _minimum_, and _maximum_ value parameters
    > * To learn how to implement **configurations**, follow this Onshape [tutorial](https://www.onshape.com/videos/introducing-onshape-configurations)
