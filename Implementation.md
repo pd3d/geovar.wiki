@@ -2,8 +2,8 @@
 
 1. **Create a _constrained part_ using Onshape's configurations**
    > **NOTES:**
-   > * Constraints can be imposed to an **Onshape** document through **configuration variables**
-   > * Here we recommend the use of **configurations** as these feature _default_, _minimum_, and _maximum_ value parameters
+   > * Constraints can be imposed through **configuration variables**
+   > * **Configurations** feature _default_, _minimum_, and _maximum_ value parameters
 
 2.  **Generate Onshape API Access and Secret keys**
     1.  Log into Onshape's [developer portal](https://dev-portal.onshape.com/keys)
