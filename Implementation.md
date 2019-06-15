@@ -1,4 +1,4 @@
-> **NOTE** The following steps apply to all operating systems and applications
+> **NOTE** The following steps are irrelevant to the operating system
 
 1. **Create a _constrained part_ using Onshape's configurations**
    > **NOTES:**
@@ -7,10 +7,7 @@
    > * To learn how to implement **configurations**, follow this Onshape [tutorial](https://www.onshape.com/videos/introducing-onshape-configurations)
    > * **permute** is the example Onshape part available to test the implementation of **GEOVAR**. Search for **permute** within Onshape's public domain and create a copy for testing and validation
 
-<br></br>
-<img align="center" src="https://github.com/pd3d/geovar/blob/win3/media/fig_onshape_permute.PNG">
-_**Figure. Onshape Document Permute**_
-<br></br>
+![Permute Cylinder](https://github.com/pd3d/geovar/blob/master/media/fig_permute_screenshot.PNG)
 
 2.  **Generate Onshape API Access and Secret keys**
     1.  Log into Onshape's [developer portal](https://dev-portal.onshape.com/keys)
