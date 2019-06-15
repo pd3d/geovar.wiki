@@ -7,7 +7,9 @@
 
 2.  **Generate Onshape API Access and Secret keys**
     1.  Log into Onshape's [developer portal](https://dev-portal.onshape.com/keys)
+
     2.  Select `Create new API key`
+
     3.  Select all the permissions required by your application
 
     > **NOTE** _**geovar**_ only requires permission to: **read your documents**, **write to your documents**, and **delete your documents and workspaces**. 
