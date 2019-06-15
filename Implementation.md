@@ -10,7 +10,7 @@
     2.  Select `Create new API key`
     3.  Select all the permissions required by your application
 
-> **NOTE** GEOVAR only requires permission to: **read your documents**, **write to your documents**, and **delete your documents and workspaces**. 
+    > **NOTE** _**geovar**_ only requires permission to: **read your documents**, **write to your documents**, and **delete your documents and workspaces**. 
 
 3.  **Create a file using a text editor like Notepad**
     1.  Within the file, type the following information;
