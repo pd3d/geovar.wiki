@@ -1,6 +1,6 @@
 > **NOTE** The following steps are irrelevant to the operating system
 
-1. **Create a _constrained part_ using Onshape's configurations**
+#1. **Create a _constrained part_ using Onshape's configurations**
 > **NOTES:**
 > * Constraints can be imposed to an **Onshape** document through **configuration variables**
 > * Here we recommend the use of **configurations** as these feature _default_, _minimum_, and _maximum_ value parameters
