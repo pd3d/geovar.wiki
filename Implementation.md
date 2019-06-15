@@ -27,4 +27,6 @@
 
 >   **NOTE** Both **periods** on the `.onshapepy.` name are necessary!
 
+4. **Clone the _**geovar**_ repository
+
 5. **ENJOY!**
