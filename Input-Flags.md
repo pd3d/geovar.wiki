@@ -13,3 +13,5 @@ Mode refers to the mode of operation. **_geovar_** currently has three (3) modes
    * The program **only** relies on the **input XML file**
    * The program uses [**TetGen**](http://wias-berlin.de/software/index.jsp?id=TetGen&lang=1) to produce volumetric meshes of the geometric variants
    * The program **exports .STL files and generates .EDGE, .ELE, .FACE, .MESH, .SMESH, and .VTK** files, corresponding to each geometric variant
+
+1. **Generate, Mesh, and Simulate** Geometric Variations `mode = 3`
