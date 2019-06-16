@@ -14,4 +14,15 @@ Execution through the command line or terminal allows the user to use the progra
 
 2. Execute using **Python 3.x**
    ```
+   python -m geovar -m [mode] -i [filename]
+   ```
+   **IF** using _permute_, you may use;
+   ```
    python -m geovar -m 1 -i permute
+   ```
+   Using `mode = 1`, _**geovar**_ will generate **27 geometric variants** of the permute document
+   
+   **ELSE** using;
+   ```
+   python -m geovar -m 2 -i permute
+   ```
