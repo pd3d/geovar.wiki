@@ -26,9 +26,7 @@ Execution through the command line or terminal allows the user to use the progra
    ```
    python -m geovar -m 2 -i permute
    ```
-   Using `mode = 2`, _**geovar**_ will generate **27 geometric variants and meshes**:
-   
-   
+   Using `mode = 2`, _**geovar**_ will generate **27 geometric variants and meshes**
    ```
    Table: Output files by mode and type
    ----------------------------------------
@@ -42,3 +40,12 @@ Execution through the command line or terminal allows the user to use the progra
    2-3    SMESH       27
    2-3    VTK         27
    ```
+
+# Python IDE
+Execution through the Python IDE allows full editing control of **_geovar_**, but input parameters may have to be hard-coded as defaults
+
+1. Open your **Python 3.x** IDE
+
+2. Open the **_geovar.py_** script or module
+
+3. Press `F5` or `Run > Run Module`
