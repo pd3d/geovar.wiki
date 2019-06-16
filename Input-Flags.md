@@ -18,4 +18,5 @@ Mode refers to the mode of operation. **_geovar_** currently has three (3) modes
 
 # FILENAME
 Filename refers to the name of the input file.
-Simply put, the user is only require to provide the **filename** of the **input XML file**
+* The user is only require to provide the **filename** of the **input XML file**
+* The user does not need to specify the extension (.XML)
