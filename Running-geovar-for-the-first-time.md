@@ -20,9 +20,25 @@ Execution through the command line or terminal allows the user to use the progra
    ```
    python -m geovar -m 1 -i permute
    ```
-   Using `mode = 1`, _**geovar**_ will generate **27 geometric variants** of the permute document
+   Using `mode = 1`, _**geovar**_ will generate **27 geometric variants**
    
    **ELSE** using;
    ```
    python -m geovar -m 2 -i permute
+   ```
+   Using `mode = 2`, _**geovar**_ will generate **27 geometric variants and meshes**:
+   
+   
+   ```
+   Table: Output files by mode and type
+   ----------------------------------------
+   Mode | File Type | # of files
+   -----|-----------|---------------------- 
+   1-3    STL         27
+   2-3    EDGE        27
+   2-3    ELE         27
+   2-3    FACE        27
+   2-3    MESH        27
+   2-3    SMESH       27
+   2-3    VTK         27
    ```
