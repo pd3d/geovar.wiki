@@ -10,7 +10,7 @@ There are two ways of running/executing/using _**geovar**_:
 # Command line
 Execution through the command line or terminal allows the user to use the program [_flags_](https://github.com/pd3d/geovar/wiki/flags)
 
-> **NOTE:** For more information go to the [_flags wiki page_](https://github.com/pd3d/geovar/wiki/flags)
+> **NOTE:** For more information go to the [_flags_ wiki page](https://github.com/pd3d/geovar/wiki/flags)
 
 1. Go to the _**geovar**_ directory
 
