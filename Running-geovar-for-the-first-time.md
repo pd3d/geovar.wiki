@@ -52,3 +52,5 @@ Execution through the Python IDE allows full editing control of **_geovar_**, bu
 2. Open the **_geovar.py_** script or module
 
 3. Press `F5` or `Run > Run Module`
+
+![IDE Execution](https://github.com/pd3d/geovar/blob/master/media/fig_geovar_idle.PNG)
