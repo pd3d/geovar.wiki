@@ -14,3 +14,4 @@ To start using _**geovar**_ follow, in order, the guides linked below;
 1. [Installation (Windows)](https://github.com/pd3d/geovar/wiki/Installation-(Windows))
    1. Otherwise, [Installation (Linux)](https://github.com/pd3d/geovar/wiki/Installation-(Linux))
 2. [Implementation](https://github.com/pd3d/geovar/wiki/Implementation)
+3. [Running geovar for the first time](https://github.com/pd3d/geovar/wiki/Running-geovar-for-the-first-time)
