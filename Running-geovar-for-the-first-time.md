@@ -27,6 +27,9 @@ Execution through the command line or terminal allows the user to use the progra
    python -m geovar -m 2 -i permute
    ```
    Using `mode = 2`, _**geovar**_ will generate **27 geometric variants and meshes**
+
+![Command Line Execution](https://github.com/pd3d/geovar/blob/master/media/fig_geovar_cmd.PNG)
+
    ```
    Table: Output files by mode and type
    ----------------------------------------
