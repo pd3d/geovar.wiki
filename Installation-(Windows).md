@@ -12,8 +12,6 @@ The following steps will cover the installation of the _**geovar**_ program on a
    * Ensure to [download](https://www.python.org/downloads/release/python-373/) and install the **64-bit** version of **Python 3.x**
    * Add **Python 3.x** to your system's **PATH** variable
 
-<img align="center" src="https://github.com/pd3d/geovar/blob/win3/media/fig_python_install.png"> 
-
 2. **Using the Windows Command Prompt, install the following packages**
    ```
    python -m pip install -U pip
