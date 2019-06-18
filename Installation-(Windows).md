@@ -21,8 +21,10 @@ The following steps will cover the installation of the _**geovar**_ program on a
    python -m pip install pexpect
    python -m pip install vtk
    ```
-   >   **NOTES:** 
+   >   **NOTES:**
+ 
    >   **IF** Any additional **modules** are missing `ModuleNorFoundError: No module named '<module_name>'`, try installing said module in the command prompt `python -m pip install <module_name>`
+
    >   Missing modules `ModuleNorFoundError: No module named '<module_name>'` will be identified by IDLE
 
 3. **Clone the _geovar_ GitHub [repo](https://github.com/pd3d/geovar)**
